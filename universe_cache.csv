@@ -3,7 +3,7 @@ AAPL,Apple Inc. Common Stock,341.39,4961141612980.0,Technology,Computer Manufact
 GOOGL,Alphabet Inc. Class A Common Stock,271.9,3342738600000.0,Technology,Computer Software: Programming Data Processing
 GOOG,Alphabet Inc. Class C Capital Stock,268.34,3298971960000.0,Technology,Computer Software: Programming Data Processing
 MSFT,Microsoft Corporation Common Stock,441.28,3277031131907.0,Technology,Computer Software: Prepackaged Software
-NVDA,NVIDIA Corporation Common Stock,125.51,3024791000000.0,Technology,Semiconductors
+NVDA,NVIDIA Corporation Common Stock,125.51,3012240000000.0,Technology,Semiconductors
 AMZN,Amazon.com Inc. Common Stock,249.9,2702203262669.0,Consumer Discretionary,Catalog/Specialty Distribution
 SPCX,Space Exploration Technologies Corp. Class A Common Stock,139.17,1890076636382.0,Technology,Computer Software: Programming Data Processing
 META,Meta Platforms Inc. Class A Common Stock,649.37,1659946382461.0,Technology,Computer Software: Programming Data Processing
@@ -15,7 +15,7 @@ SKHY,SK hynix Inc. American Depositary Shares,124.57,907947753350.0,Technology,S
 MU,Micron Technology Inc. Common Stock,708.95,803062373774.0,Technology,Semiconductors
 AMD,Advanced Micro Devices Inc. Common Stock,407.02,674154352513.0,Technology,Semiconductors
 ASML,ASML Holding N.V. New York Registry Shares,1247.14,480669786728.0,Technology,Industrial Machinery/Components
-COST,Costco Wholesale Corporation Common Stock,1067.2,472907641253.0,Consumer Discretionary,Department/Specialty Retail Stores
+COST,Costco Wholesale Corporation Common Stock,1067.2,473636171736.0,Consumer Discretionary,Department/Specialty Retail Stores
 CSCO,Cisco Systems Inc. Common Stock (DE),116.09,457678809681.0,Telecommunications,Computer Communications Equipment
 PLTR,Palantir Technologies Inc. Class A Common Stock,180.72,435444383501.0,Technology,Computer Software: Prepackaged Software
 PANW,Palo Alto Networks Inc. Common Stock,438.95,360377950000.0,Technology,Computer peripheral equipment
@@ -132,7 +132,6 @@ ALAB,Astera Labs Inc. Common Stock,179.15,31312208736.0,Technology,Semiconductor
 MCHP,Microchip Technology Incorporated Common Stock,57.17,31113264756.0,Technology,Semiconductors
 ILMN,Illumina Inc. Common Stock,201.575,30478140000.0,Health Care,Medical Specialities
 STLD,Steel Dynamics Inc.,212.82,30266725583.0,Industrials,Steel/Iron Ore
-CPRT,Copart Inc. (DE) Common Stock,31.93,29579250051.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
 EXPE,Expedia Group Inc. Common Stock,248.27,29438442454.0,Consumer Discretionary,Transportation Services
 TW,Tradeweb Markets Inc. Class A Common Stock,126.6,29388190480.0,Finance,Investment Bankers/Brokers/Service
 RYAAY,Ryanair Holdings plc American Depositary Shares,55.63,29274385682.0,Consumer Discretionary,Air Freight/Delivery Services
@@ -142,6 +141,7 @@ DXCM,DexCom Inc. Common Stock,76.09,28377835655.0,Health Care,Medical/Dental Ins
 NTRS,Northern Trust Corporation Common Stock,155.83,28223587709.0,Finance,Major Banks
 FWONK,Liberty Media Corporation Series C Common Stock,111.7,28014332745.0,Industrials,Broadcasting
 CTSH,Cognizant Technology Solutions Corporation Class A Common Stock,62.66,28010926431.0,Technology,EDP Services
+CPRT,Copart Inc. (DE) Common Stock,31.93,27851339709.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
 CINF,Cincinnati Financial Corporation Common Stock,180.69,27737780444.0,Finance,Property-Casualty Insurers
 ECHO,EchoStar  Corporation Common Stock,94.14,27392683512.0,Consumer Discretionary,Telecommunications Equipment
 CASY,Casey's General Stores Inc. Common Stock,741.31,27346221656.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
@@ -156,15 +156,15 @@ COIN,Coinbase Global Inc. Class A Common Stock,100.54,26619314046.0,Finance,Fina
 NBIS,Nebius Group N.V. Class A Ordinary Shares,90.21,26422725955.0,Technology,Computer Software: Programming Data Processing
 FISV,Fiserv Inc. Common Stock,48.78,25953287782.0,Consumer Discretionary,Business Services
 ZM,Zoom Communications Inc. Class A Common Stock,88.345,25583597970.0,Technology,Computer Software: Programming Data Processing
+CRWV,CoreWeave Inc. Class A Common Stock,43.93,24738113055.0,Technology,Computer Software: Prepackaged Software
 FLEX,Flex Ltd. Ordinary Shares,66.6,24606089546.0,Technology,Electrical Products
-CRWV,CoreWeave Inc. Class A Common Stock,43.93,24430603055.0,Technology,Computer Software: Prepackaged Software
 CBRS,Cerebras Systems Inc. Class A Common Stock,100.44,24407257880.0,Technology,Semiconductors
 ON,ON Semiconductor Corporation Common Stock,61.64,23995495902.0,Technology,Semiconductors
 INCY,Incyte Corp. Common Stock,116.43,23732217044.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch
 ALNY,Alnylam Pharmaceuticals Inc. Common Stock,173.52,23240848188.0,Health Care,Biotechnology: Pharmaceutical Preparations
 UTHR,United Therapeutics Corporation Common Stock,545.01,23211281557.0,Health Care,Biotechnology: Pharmaceutical Preparations
-ARXS,Arxis Inc. Class A Common Stock,52.17,22470760636.0,Industrials,Military/Government/Technical
 BNTX,BioNTech SE American Depositary Share,89.3,22432549884.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+ARXS,Arxis Inc. Class A Common Stock,52.17,22270106834.0,Industrials,Military/Government/Technical
 RGLD,Royal Gold Inc. Common Stock,261.72,22126962462.0,Industrials,Precious Metals
 VTRS,Viatris Inc. Common Stock,19.29,22115111722.0,Health Care,Biotechnology: Pharmaceutical Preparations
 FFIV,F5 Inc. Common Stock,387.14,22042237883.0,Telecommunications,Computer Communications Equipment
@@ -210,8 +210,8 @@ HTHT,H World Group Limited American Depositary Shares,53.62,16489427175.0,Consum
 SOFI,SoFi Technologies Inc. Common Stock  ,12.65,16417681655.0,Finance,Finance: Consumer Services
 HAS,Hasbro Inc. Common Stock,117.36,16414273445.0,Consumer Discretionary,Recreational Games/Products/Toys
 CRDO,Credo Technology Group Holding Ltd Ordinary Shares,86.75,16403728224.0,Technology,Semiconductors
+RIVN,Rivian Automotive Inc. Class A Common Stock,11.015,16297947329.0,Industrials,Auto Manufacturing
 CHRW,C.H. Robinson Worldwide Inc. Common Stock,139.92,16229246363.0,Industrials,Integrated Freight & Logistics
-RIVN,Rivian Automotive Inc. Class A Common Stock,11.015,16077589148.0,Industrials,Auto Manufacturing
 KSPI,Joint Stock Company Kaspi.kz American Depository Shares,84.53,16004357796.0,,
 JAZZ,Jazz Pharmaceuticals plc Common Stock (Ireland),247.68,15898344399.0,Health Care,Biotechnology: Pharmaceutical Preparations
 NWS,News Corporation Class B Common Stock,29.58,15889640464.0,Consumer Discretionary,Newspapers/Magazines
@@ -237,9 +237,9 @@ TSEM,Tower Semiconductor Ltd. Ordinary Shares,121.43,13725354330.0,Technology,Se
 LECO,Lincoln Electric Holdings Inc. Common Shares,252.34,13665969053.0,Industrials,Industrial Machinery/Components
 REG,Regency Centers Corporation Common Stock,74.49,13640987060.0,Real Estate,Real Estate Investment Trusts
 BTSG,BrightSpring Health Services Inc. Common Stock,68.02,13534933308.0,Health Care,Medical/Nursing Services
+SAIL,SailPoint Inc. Common Stock,23.385,13453897042.0,Technology,Computer Software: Prepackaged Software
 TIGO,Millicom International Cellular S.A. Common Stock,80.28,13450177752.0,Telecommunications,Telecommunications Equipment
 LOGI,Logitech International S.A. Ordinary Shares,94.65,13423125190.0,Technology,Computer peripheral equipment
-SAIL,SailPoint Inc. Common Stock,23.385,13350768538.0,Technology,Computer Software: Prepackaged Software
 CART,Maplebear Inc. Common Stock,56.34,13331739271.0,Consumer Discretionary,Business Services
 FROG,JFrog Ltd. Ordinary Shares,106.705,13297845463.0,Technology,Computer Software: Prepackaged Software
 CG,The Carlyle Group Inc. Common Stock,37.44,13250567940.0,Finance,Investment Managers
@@ -297,7 +297,7 @@ NVMI,Nova Ltd. Ordinary Shares,292.1,9283806121.0,Technology,Electronic Componen
 CAE,CAE Inc. Common Shares,29.03,9282861934.0,Miscellaneous,Industrial Machinery/Components
 PTGX,Protagonist Therapeutics Inc. Common Stock,141.78,9253996763.0,Health Care,Biotechnology: Pharmaceutical Preparations
 WTFC,Wintrust Financial Corporation Common Stock,135.085,9116120448.0,Finance,Major Banks
-UMBF,UMB Financial Corporation Common Stock,118.37,8990515181.0,Finance,Major Banks
+UMBF,UMB Financial Corporation Common Stock,118.37,8990857980.0,Finance,Major Banks
 PAYP,PayPay Corporation American Depository Shares,13.22,8951832245.0,Consumer Discretionary,Business Services
 XP,XP Inc. Class A Common Stock,14.65,8786370052.0,Finance,Investment Bankers/Brokers/Service
 MORN,Morningstar Inc. Common Stock,236.09,8759956784.0,Finance,Investment Managers
@@ -346,7 +346,7 @@ COLB,Columbia Banking System Inc. Common Stock,26.25,7253332695.0,Finance,Major 
 CGON,CG Oncology Inc. Common stock,80.25,7167843009.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 HUT,Hut 8 Corp. Common Stock,59.23,7109824442.0,Finance,Finance: Consumer Services
 IESC,IES Holdings Inc. Common Stock,178.04,7105920195.0,Industrials,Engineering & Construction
-AVAV,AeroVironment Inc. Common Stock,139.7,7099652069.0,Industrials,Aerospace
+AVAV,AeroVironment Inc. Common Stock,139.7,7099231153.0,Industrials,Aerospace
 CROX,Crocs Inc. Common Stock,153.75,7030224746.0,Consumer Discretionary,Shoe Manufacturing
 MIRM,Mirum Pharmaceuticals Inc. Common Stock,107.65,7027612037.0,Health Care,Biotechnology: Pharmaceutical Preparations
 CBSH,Commerce Bancshares Inc. Common Stock,47.13,7005143561.0,Finance,Major Banks
@@ -369,7 +369,7 @@ IDCC,InterDigital Inc. Common Stock,259.055,6671506106.0,Miscellaneous,Multi-Sec
 ARWR,Arrowhead Pharmaceuticals Inc. Common Stock,47.11,6659846668.0,Health Care,Biotechnology: Pharmaceutical Preparations
 CHRD,Chord Energy Corporation Common Stock,123.9,6589397613.0,Energy,Oil & Gas Production
 FSV,FirstService Corporation Common Shares,157.12,6585029138.0,Finance,Real Estate
-CPB,The Campbell's Company Common Stock,22.0,6561163246.0,Consumer Staples,Packaged Foods
+CPB,The Campbell's Company Common Stock,22.0,6577375508.0,Consumer Staples,Packaged Foods
 NXST,Nexstar Media Group Inc. Common Stock,212.66,6554399814.0,Industrials,Broadcasting
 ERAS,Erasca Inc. Common Stock,18.65,6545337158.0,Health Care,Biotechnology: Pharmaceutical Preparations
 ZG,Zillow Group Inc. Class A Common Stock,28.82,6499505248.0,Consumer Discretionary,Business Services
@@ -827,13 +827,14 @@ AAPG,Ascentage Pharma Group International American Depository Shares,16.19,15110
 PRGS,Progress Software Corporation Common Stock (DE),36.91,1508666427.0,Technology,Computer Software: Prepackaged Software
 ANAB,AnaptysBio Inc. Common Stock,50.68,1506708646.0,Health Care,Biotechnology: Pharmaceutical Preparations
 EZPW,EZCORP Inc. Class A Non Voting Common Stock,24.47,1501193562.0,Consumer Discretionary,Other Specialty Stores
+VOR,Vor Biopharma Inc. Common Stock,23.25,1488790640.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 EYE,National Vision Holdings Inc. Common Stock,19.0,1483275261.0,Health Care,Ophthalmic Goods
 WERN,Werner Enterprises Inc. Common Stock,24.69,1480835982.0,Industrials,Trucking Freight/Courier Services
 SRPT,Sarepta Therapeutics Inc. Common Stock (DE),13.79,1478782344.0,Health Care,Biotechnology: Pharmaceutical Preparations
 QURE,uniQure N.V. Ordinary Shares,21.08,1478527169.0,Health Care,Biotechnology: Pharmaceutical Preparations
+MESO,Mesoblast Limited American Depositary Shares,11.32,1476721010.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 CRAI,CRA International Inc. Common Stock,235.09,1475687671.0,Consumer Discretionary,Other Consumer Services
 GENB,Generate Biomedicines Inc. Common Stock,11.42,1474283926.0,Health Care,Biotechnology: Pharmaceutical Preparations
-MESO,Mesoblast Limited American Depositary Shares,11.32,1472560061.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 TCBK,TriCo Bancshares Common Stock,45.96,1469186315.0,Finance,Major Banks
 NBTX,Nanobiotix S.A. American Depositary Shares,28.78,1462251448.0,Health Care,Biotechnology: Pharmaceutical Preparations
 ESQ,Esquire Financial Holdings Inc. Common Stock,120.11,1461090947.0,Finance,Commercial Banks
@@ -850,7 +851,6 @@ FSUN,FirstSun Capital Bancorp Common Stock,33.7,1432195035.0,Finance,Major Banks
 IMOS,ChipMOS TECHNOLOGIES INC. American Depositary Shares,40.89,1431115489.0,Technology,Semiconductors
 BL,BlackLine Inc. Common Stock,25.03,1429435617.0,Technology,Computer Software: Prepackaged Software
 ASTH,Astrana Health Inc. Common Stock,28.77,1428927099.0,Consumer Discretionary,Professional Services
-VOR,Vor Biopharma Inc. Common Stock,23.25,1428348498.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 PAX,Patria Investments Limited Class A Common Shares,8.735,1417574508.0,Finance,Investment Managers
 CTY,City Therapeutics Inc. Common Stock,26.35,1413273555.0,Health Care,Biotechnology: Pharmaceutical Preparations
 ANDE,Andersons Inc. (The) Common Stock,41.89,1410123675.0,Industrials,Farming/Seeds/Milling
@@ -951,7 +951,7 @@ OMER,Omeros Corporation Common Stock,14.49,1078977144.0,Health Care,Biotechnolog
 JCAP,Jefferson Capital Inc. Common Stock,18.77,1078519226.0,Finance,Finance Companies
 STRA,Strategic Education Inc. Common Stock,49.16,1075725363.0,Real Estate,Other Consumer Services
 TNDM,Tandem Diabetes Care Inc. Common Stock,15.4,1074825228.0,Health Care,Medical/Dental Instruments
-SMPL,The Simply Good Foods Company Common Stock,12.31,1069270814.0,Consumer Staples,Packaged Foods
+SMPL,The Simply Good Foods Company Common Stock,12.31,1070994201.0,Consumer Staples,Packaged Foods
 GLIBK,Liberty Capital Corporation Series C GCI Group Common Stock,26.67,1064266190.0,Telecommunications,Cable & Other Pay Television Services
 VSTM,Verastem Inc. Common Stock,8.43,1062304798.0,Health Care,Biotechnology: Pharmaceutical Preparations
 EVCM,EverCommerce Inc. Common Stock,6.04,1060830393.0,Technology,Computer Software: Prepackaged Software
@@ -1015,6 +1015,7 @@ CNL,Collective Mining Ltd. Common Shares,9.87,918884238.0,,
 CCNE,CNB Financial Corporation Common Stock,30.99,917843660.0,Finance,Major Banks
 EGBN,Eagle Bancorp Inc. Common Stock,29.86,910513097.0,Finance,Major Banks
 CFFN,Capitol Federal Financial Inc. Common Stock,7.42,910185897.0,Finance,Savings Institutions
+BBTX,Bambusa Therapeutics Inc. Common stock,17.48,908518158.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 IMTX,Immatics N.V. Ordinary Shares,6.05,905271640.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 WLFC,Willis Lease Finance Corporation Common Stock,39.475,900541754.0,Consumer Discretionary,Industrial Specialties
 AKTS,Aktis Oncology Inc. Common stock,16.125,899740251.0,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -1104,10 +1105,9 @@ SPFI,South Plains Financial Inc. Common Stock,37.76,711684356.0,Finance,Major Ba
 OLMA,Olema Oncology Inc. Common Stock,8.11,710486793.0,Health Care,Biotechnology: Pharmaceutical Preparations
 INMD,InMode Ltd. Ordinary Shares,12.315,707875707.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus
 BBSI,Barrett Business Services Inc. Common Stock,29.46,705988484.0,Consumer Discretionary,Professional Services
-BBTX,Bambusa Therapeutics Inc. Common stock,17.48,705962575.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 PGC,Peapack-Gladstone Financial Corporation Common Stock,39.77,705383150.0,Finance,Commercial Banks
 TLS,Telos Corporation Common Stock,9.59,705181192.0,Technology,EDP Services
-DAKT,Daktronics Inc. Common Stock,14.6,702152690.0,Consumer Discretionary,Miscellaneous manufacturing industries
+DAKT,Daktronics Inc. Common Stock,14.6,699206191.0,Consumer Discretionary,Miscellaneous manufacturing industries
 LTGO,Latigo Biotherapeutics Inc. Common Stock,10.49,695480150.0,Health Care,Biotechnology: Pharmaceutical Preparations
 RSVR,Reservoir Media Inc. Common Stock,10.52,694439160.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
 NVCT,Nuvectis Pharma Inc. Common Stock,20.18,693968163.0,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -1119,6 +1119,7 @@ BGIN,Bgin Blockchain Limited Class A Ordinary Shares,6.05,684472443.0,Finance,Fi
 JBSS,John B. Sanfilippo & Son Inc. Common Stock,58.43,683250095.0,Consumer Staples,Specialty Foods
 SGHT,Sight Sciences Inc. Common Stock,12.29,683065627.0,Health Care,Medical/Dental Instruments
 DJCO,Daily Journal Corp. (S.C.) Common Stock,494.52,681424823.0,Consumer Discretionary,Newspapers/Magazines
+KURA,Kura Oncology Inc. Common Stock,7.32,680335484.0,Health Care,Biotechnology: Pharmaceutical Preparations
 DCTH,Delcath Systems Inc. Common Stock,19.53,679410968.0,Health Care,Medical/Dental Instruments
 LEGH,Legacy Housing Corporation Common Stock (TX),28.56,679243565.0,Consumer Discretionary,Homebuilding
 FCEL,FuelCell Energy Inc. Common Stock,8.475,677611811.0,Energy,Industrial Machinery/Components
@@ -1126,7 +1127,6 @@ CLYM,Climb Bio Inc. Common Stock,11.53,677251192.0,Health Care,Biotechnology: Ph
 APMD,Apnimed Inc. Common Stock,16.24,676083851.0,Health Care,Biotechnology: Pharmaceutical Preparations
 SMBC,Southern Missouri Bancorp Inc. Common Stock,61.8,675326051.0,Finance,Banks
 SCHL,Scholastic Corporation Common Stock,36.64,674522028.0,Consumer Discretionary,Books
-KURA,Kura Oncology Inc. Common Stock,7.32,672552040.0,Health Care,Biotechnology: Pharmaceutical Preparations
 SHBI,Shore Bancshares Inc Common Stock,20.2,671616165.0,Finance,Major Banks
 QFIN,Qfin Holdings Inc. American Depositary Shares,5.475,666591565.0,Finance,Finance: Consumer Services
 CARL,Carlsmed Inc. Common Stock,24.08,659890439.0,Health Care,Medical/Dental Instruments
@@ -1215,6 +1215,7 @@ NTGR,NETGEAR Inc. Common Stock,20.21,530579496.0,Utilities,Telecommunications Eq
 BWFG,Bankwell Financial Group Inc. Common Stock,66.55,530534737.0,Finance,Major Banks
 BRCB,Black Rock Coffee Bar Inc. Class A Common Stock,10.56,529575985.0,Consumer Discretionary,Restaurants
 AGCC,Agencia Comercial Spirits Ltd Class A Ordinary Shares,9.21,527608665.0,Consumer Staples,Beverages (Production/Distribution)
+PHOE,Phoenix Asia Holdings Limited Ordinary Shares,18.0,523800000.0,Consumer Discretionary,Engineering & Construction
 FENC,Fennec Pharmaceuticals Inc. Common Stock,14.8,522515732.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 CIVB,Civista Bancshares Inc. Common Stock,25.22,522356968.0,Finance,Major Banks
 DBVT,DBV Technologies S.A. American Depositary Shares,8.3,521885416.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
@@ -1299,7 +1300,6 @@ GLAD,Gladstone Capital Corporation Common Stock,17.43,393797193.0,Consumer Discr
 BMRC,Bank of Marin Bancorp Common Stock,24.28,393666475.0,Finance,Major Banks
 IPX,IperionX Limited American Depositary Share,11.54,391649217.0,Basic Materials,Other Metals and Minerals
 PRAA,PRA Group Inc. Common Stock,10.33,389052675.0,Finance,Finance Companies
-PHOE,Phoenix Asia Holdings Limited Ordinary Shares,18.0,388800000.0,Consumer Discretionary,Engineering & Construction
 MBUU,Malibu Boats Inc. Class A Common Stock,19.78,388742769.0,Industrials,Marine Transportation
 PNRG,PrimeEnergy Resources Corporation Common Stock,245.86,387106570.0,Energy,Oil & Gas Production
 CTNM,Contineum Therapeutics Inc. Class A Common Stock,9.85,386768258.0,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -1381,7 +1381,7 @@ KINS,Kingstone Companies Inc. Common Stock,20.68,299480460.0,Finance,Property-Ca
 ARQQ,Arqit Quantum Inc. Ordinary Shares,17.14,298277325.0,Technology,Computer Software: Prepackaged Software
 FRAF,Franklin Financial Services Corporation Common Stock,65.97,296910058.0,Finance,Major Banks
 JMSB,John Marshall Bancorp Inc. Common Stock,21.02,296632853.0,Finance,Major Banks
-CTRN,Citi Trends Inc. Common Stock,35.47,295800185.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores
+CTRN,Citi Trends Inc. Common Stock,35.47,295743007.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores
 GBLI,Global Indemnity Group LLC Class A Common Stock ,19.93,291787437.0,Finance,Property-Casualty Insurers
 HWBK,Hawthorn Bancshares Inc. Common Stock,39.73,290636472.0,Finance,Major Banks
 CMTV,Community Bancorp. Common Stock,51.64,289710057.0,Finance,Major Banks
@@ -1417,8 +1417,8 @@ ATLO,Ames National Corporation Common Stock,29.87,264565161.0,Finance,Major Bank
 ANTX,AN2 Therapeutics Inc. Common Stock,6.015,264255485.0,Health Care,Biotechnology: Pharmaceutical Preparations
 TBCH,Turtle Beach Corporation Common Stock,14.71,263901386.0,Telecommunications,Telecommunications Equipment
 ULBI,Ultralife Corporation Common Stock,15.695,261605029.0,Miscellaneous,Industrial Machinery/Components
+JACK,Jack In The Box Inc. Common Stock,13.555,261547236.0,Consumer Discretionary,Restaurants
 FLXS,Flexsteel Industries Inc. Common Stock,62.75,261163806.0,Consumer Discretionary,Home Furnishings
-JACK,Jack In The Box Inc. Common Stock,13.555,259975818.0,Consumer Discretionary,Restaurants
 GLSI,Greenwich LifeSciences Inc. Common Stock,17.66,259217153.0,Health Care,Biotechnology: Pharmaceutical Preparations
 FNRN,First Northern Community Bancorp Common stock,15.86,258348409.0,Finance,Savings Institutions
 OVLY,Oak Valley Bancorp (CA) Common Stock,30.67,258238854.0,Finance,Major Banks
@@ -1443,7 +1443,7 @@ KROS,Keros Therapeutics Inc. Common Stock,12.24,240202338.0,Health Care,Biotechn
 AZ,A2Z Cust2Mate Solutions Corp. Common Shares,5.32,239492031.0,Industrials,Industrial Machinery/Components
 RMBI,Richmond Mutual Bancorporation Inc. Common Stock,14.27,239151586.0,Finance,Major Banks
 STRT,STRATTEC SECURITY CORPORATION Common Stock,58.87,237220550.0,Consumer Discretionary,Auto Parts:O.E.M.
-KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235903608.0,Consumer Discretionary,Restaurants
+KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235904190.0,Consumer Discretionary,Restaurants
 OFIX,Orthofix Medical Inc. Common Stock (DE),5.755,234572655.0,Health Care,Medical/Dental Instruments
 RDIB,Reading International Inc Class B Common Stock,10.11,231419184.0,Consumer Discretionary,Movies/Entertainment
 AVNW,Aviat Networks Inc. Common Stock,17.88,230898959.0,Technology,Radio And Television Broadcasting And Communications Equipment
@@ -1619,8 +1619,8 @@ JRSH,Jerash Holdings (US) Inc. Common Stock,6.53,82930608.0,Consumer Discretiona
 MAYS,J. W. Mays Inc. Common Stock,41.0,82646980.0,Real Estate,Building operators
 CPBI,Central Plains Bancshares Inc. Common Stock,19.82,82575927.0,Finance,Savings Institutions
 CPHC,Canterbury Park Holding Corporation 'New' Common Stock,15.6941,81573490.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+HNNA,Hennessy Advisors Inc. Common Stock,10.02,80299819.0,Finance,Investment Managers
 LAKE,Lakeland Industries Inc. Common Stock,8.01,79550081.0,Health Care,Industrial Specialties
-HNNA,Hennessy Advisors Inc. Common Stock,10.02,79202188.0,Finance,Investment Managers
 UBCP,United Bancorp Inc. Common Stock,13.75,78564241.0,Finance,Major Banks
 ATRA,Atara Biotherapeutics Inc. Common Stock,7.69,78349088.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 CSPI,CSP Inc. Common Stock,7.715,77772176.0,Technology,EDP Services
@@ -1695,6 +1695,7 @@ NXTC,NextCure Inc. Common Stock,7.005,32076056.0,Health Care,Biotechnology: Phar
 EHLD,Euroholdings Ltd. Common Stock ,11.1,31264427.0,Consumer Discretionary,Marine Transportation
 SOGP,Sound Group Inc. American Depositary Shares,7.2185,30131073.0,Technology,Computer Software: Programming Data Processing
 SVRN,SVRN Inc. Common Stock,15.6,29262730.0,Consumer Discretionary,Marine Transportation
+AOMC,American Ocean Minerals Corporation Common Stock,12.4001,29110078.0,Consumer Discretionary,Marine Transportation
 EZGO,EZGO Technologies Ltd. Ordinary Shares,6.23,26593584.0,Consumer Discretionary,Motor Vehicles
 RAND,Rand Capital Corporation Common Stock,8.94,26550137.0,Finance,Finance: Consumer Services
 RYM,RYTHM Inc. Common Stock,12.0,26161536.0,Consumer Staples,Farming/Seeds/Milling
